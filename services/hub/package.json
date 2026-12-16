@@ -47,19 +47,19 @@
     "bundle": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node22 --outfile=bundle/index.js --external:bufferutil --external:utf-8-validate --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\""
   },
   "dependencies": {
-    "@fastify/websocket": "11.3.1",
+    "@fastify/websocket": "11.3.8",
     "@playhub/protocol": "workspace:*",
-    "fastify": "5.12.5"
+    "fastify": "5.12.9"
   },
   "devDependencies": {
     "@playhub/client": "workspace:*",
-    "@types/node": "26.6.3",
-    "@types/ws": "8.18.1",
+    "@types/node": "26.6.12",
+    "@types/ws": "8.18.2",
     "esbuild": "^0.28.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vitest": "5.0.2",
-    "ws": "8.22.0"
+    "vitest": "5.1.2",
+    "ws": "8.23.2"
   },
   "exports": {
     ".": "./src/embed.ts",
